@@ -1,0 +1,15 @@
+769015125, Juan Osorio, 005, A, 75.0
+769009435, Carlos Ruano, 006, E, 60.5
+769016100, Magda Aguilar, 005, B, 90.0
+769010250, Elizabeth Marroquin, 035, A, 80.1
+769019345, Carlos Jimenez, 035, A, 70.0
+769019346, Wendy Hernandez, 035, A, 70.0
+769022111, Andrea Lopez, 005, A, 88.5
+769033222, Mario Perez, 005, B, 67.0
+769044333, Lucia Morales, 006, E, 95.0
+769055444, Kevin Garcia, 006, E, 72.5
+769066555, Sofia Ramirez, 035, B, 91.0
+769077666, Diego Castillo, 035, B, 58.5
+769088777, Ana Torres, 005, A, 84.0
+769099888, Luis Gomez, 005, B, 76.5
+769011999, Pedro Martinez, 035, A, 64.0
